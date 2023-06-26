@@ -33,6 +33,7 @@ As a site visitor or authenticated user, I want to see a list of spots offered f
 * As an authenticated user, I want to create a spot to include in the listings.
 * As an authenticated user, if I make a mistake while creating a spot, I want useful error messages (a.k.a. validation).
 * As an authenticated user, when I successfully create a spot, I want to see its details immediately.
+
 ### Criteria 
 * There should be a "Create a New Spot" button in the navigation bar to the left of the User Menu button for logged-in users.
 * Upon clicking the "Create a New Spot" button, the user should be navigated to a blank form to gather the data for a new spot (see wireframe).
@@ -46,5 +47,22 @@ As a site visitor or authenticated user, I want to see a list of spots offered f
 * Validation messages must show at the top of the form or under each field with an error if the user tries to submit an incomplete form. Examples: a Required Field: " is required" (e.g. "Price per night is required", etc.), a Description Min Length: "Description needs 30 or more characters". Out of the five image URL inputs, only the first Image URL input (the Preview Image URL) is required.
 * When a spot is successfully created, the user should automatically be navigated to the new spot's detail page.
 * Navigating away and back to the create spot form form resets any errors and clears all data entered, so it displays in the default state (no errors, empty inputs, button disabled).
+
+## Manage Spots 
+
+### User Stories
+* As an authenticated user, I want to be able to view the spots I have posted in one place.
+* As an authenticated user, I want to be able to update a spot I posted.
+* As an authenticated user, I want to be able to delete a spot I posted.
+* As an authenticated user, if I have not posted any spots, I want to see a friendly message.
+
+### Criteria 
+* When opening the user drop down menu and selecting "Manage Spots", it should navigate the user to the spot management page which shows the the list of all the spots created by the user.
+* The spot management page should contain a heading with the text "Manage Spots".
+* If no spots have been posted yet by the user, show a "Create a New Spot" link, which links to the new spot form page, instead of the spot list.
+* The spot management page should contain a spot tile list similar to the one in the landing page (thumbnail image, location, rating, price).
+* Each spot in the spot tile list on the spot management page should contain an additional two buttons, "Update" and "Delete" buttons, below the city and state.
+* Clicking any part of the spot tile should navigate to that spot's detail page.
+
 
 
