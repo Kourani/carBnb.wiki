@@ -1,6 +1,6 @@
 ## View Rating and Reviews
 
-## User Stories
+### User Stories
 * As a site visitor or authenticated user, when viewing the home page, I want to see the rating of each spot (average rounded to 1 decimal place).
 * As a site visitor or authenticated user, when viewing a spot's details, I want to see the reviews posted for that spot. Starting with the most recent.
 * As an authenticated user, if there are no reviews yet, I should see a prompt encouraging me to leave the first review.
