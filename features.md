@@ -1,3 +1,6 @@
 * [Spots](spots)
 * [Reviews](reviews)
-* [Logs](logs)
+* [Styling/Layout](layout)
+* [Login](login)
+* [Signup](signup)
+* [Menu/Logout](logout)
