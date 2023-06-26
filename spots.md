@@ -64,5 +64,26 @@ As a site visitor or authenticated user, I want to see a list of spots offered f
 * Each spot in the spot tile list on the spot management page should contain an additional two buttons, "Update" and "Delete" buttons, below the city and state.
 * Clicking any part of the spot tile should navigate to that spot's detail page.
 
+## Update a Spot 
+
+### User Stories 
+* As an authenticated user, I want to update a spot I created.
+
+### Criteria 
+* Clicking "Update" on one of the spot tiles on the spot management page navigates the user to the update spot form which looks like the same as the create a new spot form, but pre-populated with the values stored in the database for the spot that was clicked, the title changed to "Update your Spot", and with a submit button text of "Update your Spot". Image URL inputs on the update spot form are optional for MVP.
+* When the update form submission is successful, the user is navigated to the updated spot's details page.
+* The updated spot's detail page should display the updated information. No refresh should be necessary.
+
+## Delete a Spot
+
+### User Stories
+* As an authenticated user, I want to delete a spot I created.
+* As an authenticated user, I want to be prompted to confirm deleting a spot before it happens.
+
+### Acceptance Criteria
+* Clicking "Delete" on one of the spot tiles on the spot management page opens a confirmation modal popup that should contain: a Title: "Confirm Delete", a Message: "Are you sure you want to remove this spot?", a Red button: "Yes (Delete Spot)", and a Dark grey button: "No (Keep Spot)".
+* After a spot is deleted, it should be removed from the spot list in the spot management page and in the landing page. No refresh should be necessary.
+
+
 
 
