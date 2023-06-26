@@ -1,4 +1,4 @@
-[Spots](spots)
-[Reviews](reviews)
-[Images](images)
-[Bookings](bookings)
+> [Spots](spots)
+> [Reviews](reviews)
+> [Images](images)
+> [Bookings](bookings)
