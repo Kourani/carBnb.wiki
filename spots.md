@@ -12,10 +12,12 @@ As a site visitor or authenticated user, I want to see a list of spots offered f
 * Each spot tile in the tile list should have the price for the spot followed by the label "night".
 * Clicking any part of the spot tile should navigate to that spot's detail page.
 
-User Stories
-As a site visitor or authenticated user, I want to see a minimum of 1 image (preview image) on the spot's details page with:
-The location, with the country
-1-5 spot images
-The host's name
-A description
-The price
+## View Spot Details 
+
+### User Stories
+* As a site visitor or authenticated user, I want to see a minimum of 1 image (preview image) on the spot's details page with:
+> 1. The location, with the country
+> 2. 1-5 spot images
+> 3. The host's name
+> 4. A description
+> 5. The price
