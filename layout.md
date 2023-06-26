@@ -1,6 +1,6 @@
 ## Application Header
 
-## User Stories
+### User Stories
 * As a site visitor or authenticated user, I want to see a logo in the upper left of every page so that I know which site I'm on.
 * As a site visitor or authenticated user, when I click the logo, I want to return to the home page.
 * As a site visitor or authenticated user, I want to see the name of the application in the browser tab so that I can quickly find this app when I have other tabs open.
