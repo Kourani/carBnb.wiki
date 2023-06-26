@@ -1,6 +1,6 @@
 ## Sign Up
 
-## User Stories
+### User Stories
 * As a site visitor, I want to quickly create an account from any page.
 * As a new user, I want to be able to automatically sign in when I create a new account.
 * As a site visitor, if I make a mistake while creating my account, I want to be able to see messages notifying me of what is wrong (could be one or more errors).
