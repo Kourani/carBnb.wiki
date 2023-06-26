@@ -1,2 +1,4 @@
 Welcome to the airBnb wiki!
-[alphabet](Import)
+[Features ](features)
+
+
