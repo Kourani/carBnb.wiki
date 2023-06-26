@@ -1,5 +1,5 @@
 
-# List of ALL Spots 
+# List of all Spots 
 
 ## User Stories
 As a site visitor or authenticated user, I want to see a list of spots offered for rent with a thumbnail image, location, and price.
