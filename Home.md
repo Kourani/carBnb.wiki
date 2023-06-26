@@ -1,4 +1,4 @@
 Welcome to the airBnb wiki!
-[Features ](features)
+* [Features ](features)
 
 
