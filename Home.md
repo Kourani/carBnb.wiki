@@ -1,5 +1,5 @@
-Welcome to the airBnb wiki!
+Welcome to the carBnb wiki!
 * [Features ](features)
-* [a](API Docs)
+* [API Docs](API Docs)
 
 
